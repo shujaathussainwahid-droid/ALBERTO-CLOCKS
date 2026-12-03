@@ -1,0 +1,107 @@
+footer {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .main-footer {
+    background-color: #171717;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.main-footer h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #d4af37;
+}
+
+.main-footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ddd;
+}
+
+.main-footer a {
+    display: block;
+    text-decoration: none;
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 14px;
+    transition: 0.3s;
+}
+
+.main-footer a:hover {
+    color: #d4af37;
+    padding-left: 5px;
+}
+
+.main-footer hr {
+    border-color: #777;
+    margin-top: 35px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    color: #bbb;
+}
+
+
+
+
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <h4>CONTACT US</h4>
+                <p>⌂ Karachi, Pakistan</p>
+                <p>☎️ +92 300 1234567</p>
+                <p>✉️ info@albertowatches.com</p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4>HELP</h4>
+                <a href="#">Search</a>
+                <a href="#">Help</a>
+                <a href="#">Information</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Shipping Details</a>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4>SUPPORT</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Refunds & Returns</a>
+                <a href="#">Deliveries</a>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4>INFORMATION</h4>
+                <a href="#">Search Terms</a>
+                <a href="#">Advanced Search</a>
+                <a href="#">Help & FAQs</a>
+                <a href="#">Store Location</a>
+                <a href="#">Orders & Returns</a>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+            <p>© 2026 Copyright: Alberto Watches</p>
+            <p>Designed by Muhammad Ali</p>
+        </div>
+    </div>
+</footer>

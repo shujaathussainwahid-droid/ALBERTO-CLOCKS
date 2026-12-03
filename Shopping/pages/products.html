@@ -1,118 +1,849 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alberto Clock</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  <script src="https://kit.fontawesome.com/6df2a31485.js" crossorigin="anonymous"></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alberto Watches | Products</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body {
+    background: #000;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #111;
+}
+
+.navbar-brand {
+    color: #d4af37 !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #d4af37 !important;
+}
+
+/* SLIDER */
+
+.hero img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+/* TITLE */
+
+.section-title {
+    text-align: center;
+    margin: 45px 0;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* PRODUCT CARDS */
+
+.product-card {
+    background: #111;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 5px 20px #d4af37;
+}
+
+.product-card img {
+    height: 250px;
+    width: 100%;
+    background: #fff;
+    padding: 10px;
+}
+
+.price {
+    color: #d4af37;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* BUTTON */
+
+.btn-gold {
+    background: #d4af37;
+    color: black;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-gold:hover {
+    background: #b38b20;
+    color: white;
+}
+
+/* MODAL */
+
+.modal-content {
+    background: #111;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+}
+
+.modal-img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* FOOTER */
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+</style>
+
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navdar" style="height: 90px;">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#"></a>
-      <a href=""><img style="margin-top: 8px;" src="../assets/images/Alberto Clock Luxury Gold Emblem.png"
-          alt="Alberto Clock Logo" height="90"></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <div class="d-flex gap-3" id="searchbar"
-          style=" align-items: center; justify-content: center; margin-left: 20px;">
-          <input class="form-control ms-5" id="search" style="width: 400px;" type="search"
-            placeholder="Search for watches" aria-label="Search">
-          <button class="btn btn-outline-warning" type="submit">Search</button>
-        </div>
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-          </li>
-          <li class="nav-item mx-2 me-2">
-            <strong><a class="nav-link" href="#"><i id="icons" class="fa-solid fa-users"></i></a></strong>
-          </li>
-          <li class="nav-item mx-2 me-2">
-            <strong><a class="nav-link" href="#"><i id="icons" class="fa-solid fa-map-location-dot"></i></a></strong>
-          </li>
-          <li class="nav-item mx-2 me-2">
-            <strong><a class="nav-link" href="#"><i id="icons" class="fa-solid fa-cart-shopping"></i></a></strong>
-          </li>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+ALBERTO WATCHES
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="products.html">Products</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
 
 
-  <nav class="navbar navbar-expand-lg navbar-dark" id="navvbar" style=" background-color: rgb(197, 196, 194);">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#"></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0" style="gap: 50px;">
-          <li class="nav-item">
-            <strong><a class="nav-link active text-dark " aria-current="page" href="#">Home</a></strong>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button"
-              data-bs-toggle="dropdown" aria-expanded="false">
-              <strong>Products</strong>
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-              <li><a class="dropdown-item text-dark" href="#">Vintage Watches</a></li>
-              <li><a class="dropdown-item text-dark" href="#">Luxury Watches</a></li>
-              <li><a class="dropdown-item text-dark" href="#">Smart Watches</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item text-dark" href="#">View All Products -></a></li>
-            </ul>
-          <li class="nav-item">
-            <strong><a class="nav-link text-dark" href="#">About Us</a></strong>
-          </li>
-          <li class="nav-item">
-            <strong><a class="nav-link text-dark" href="#">Contact Us</a></strong>
-          </li>
-          <li class="nav-item">
-            <strong><a class="nav-link text-dark" href="#">Technology</a></strong>
-          </li>
-          <li class="nav-item">
-            <strong><a class="nav-link text-dark" href="#">Store Locator</a></strong>
-          </li>
-          <li class="nav-item">
-            <strong><a class="nav-link text-dark" href="#">Support</a></strong>
-          </li>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<!-- SLIDER -->
+
+<div id="watchSlider"
+class="carousel slide hero"
+data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+
+<button type="button"
+data-bs-target="#watchSlider"
+data-bs-slide-to="0"
+class="active"></button>
+
+<button type="button"
+data-bs-target="#watchSlider"
+data-bs-slide-to="1"></button>
+
+<button type="button"
+data-bs-target="#watchSlider"
+data-bs-slide-to="2"></button>
+
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+
+<img src="../assets/images/banner1.jpg"
+alt="Luxury Watch Banner">
+
+</div>
+
+<div class="carousel-item">
+
+<img src="../assets/images/banner2.jpg"
+alt="Premium Watch Banner">
+
+</div>
+
+<div class="carousel-item">
+
+<img src="../assets/images/banner3.jpg"
+alt="Classic Watch Banner">
+
+</div>
+
+</div>
+
+<button class="carousel-control-prev"
+type="button"
+data-bs-target="#watchSlider"
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</button>
+
+<button class="carousel-control-next"
+type="button"
+data-bs-target="#watchSlider"
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</button>
+
+</div>
 
 
+<!-- PRODUCTS SECTION -->
 
-  
+<div class="container">
+
+<h2 class="section-title">
+OUR PREMIUM COLLECTION
+</h2>
+
+<div class="row g-4">
 
 
+<!-- WATCH 1 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/1.jpeg" alt="Royal Silver Watch">
+
+<div class="card-body text-center">
+
+<h5>Royal Silver Watch</h5>
+
+<p class="price">PKR 25,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Royal Silver Watch','25000','../assets/images/watch1.jpg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
 
 
+<!-- WATCH 2 -->
 
-  <script src="../bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-    crossorigin="anonymous"></script>
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/2.jpeg" alt="Golden Luxury Watch">
+
+<div class="card-body text-center">
+
+<h5>Golden Luxury Watch</h5>
+
+<p class="price">PKR 35,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Golden Luxury Watch','35000','../assets/images/2.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 3 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/3.jpeg" alt="Black Chronograph">
+
+<div class="card-body text-center">
+
+<h5>Black Chronograph</h5>
+
+<p class="price">PKR 28,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Black Chronograph','28000','../assets/images/3.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 4 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/4.jpeg" alt="Smart Digital Watch">
+
+<div class="card-body text-center">
+
+<h5>Smart Digital Watch</h5>
+
+<p class="price">PKR 18,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Smart Digital Watch','18000','../assets/images/4.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 5 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/5.jpeg" alt="Classic Leather Watch">
+
+<div class="card-body text-center">
+
+<h5>Classic Leather Watch</h5>
+
+<p class="price">PKR 22,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Classic Leather Watch','22000','../assets/images/5.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 6 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/6.jpeg" alt="Brown Leather Watch">
+
+<div class="card-body text-center">
+
+<h5>Brown Leather Watch</h5>
+
+<p class="price">PKR 30,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Brown Leather Watch','30000','../assets/images/6.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 7 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/7.jpeg" alt="Modern Silver Watch">
+
+<div class="card-body text-center">
+
+<h5>Modern Silver Watch</h5>
+
+<p class="price">PKR 27,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Modern Silver Watch','27000','../assets/images/7.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 8 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/8.jpeg" alt="Sport Edition Watch">
+
+<div class="card-body text-center">
+
+<h5>Sport Edition Watch</h5>
+
+<p class="price">PKR 15,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Sport Edition Watch','15000','../assets/images/8.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 9 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/9.jpeg" alt="Premium Gold Watch">
+
+<div class="card-body text-center">
+
+<h5>Premium Gold Edition</h5>
+
+<p class="price">PKR 40,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Premium Gold Edition','40000','../assets/images/9.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 10 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/10.jpeg" alt="Minimal Classic Watch">
+
+<div class="card-body text-center">
+
+<h5>Minimal Classic Watch</h5>
+
+<p class="price">PKR 20,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Minimal Classic Watch','20000','../assets/images/10.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 11 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/11.jpeg" alt="Digital Smartwatch">
+
+<div class="card-body text-center">
+
+<h5>Digital Smartwatch</h5>
+
+<p class="price">PKR 19,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Digital Smartwatch','19000','../assets/images/11.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 12 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/12.jpeg" alt="Designer Silver Watch">
+
+<div class="card-body text-center">
+
+<h5>Designer Silver Watch</h5>
+
+<p class="price">PKR 32,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Designer Silver Watch','32000','../assets/images/12.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 13 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/13.jpeg" alt="Silver Premium Watch">
+
+<div class="card-body text-center">
+
+<h5>Silver Premium Watch</h5>
+
+<p class="price">PKR 29,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Silver Premium Watch','29000','../assets/images/13.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 14 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/14.jpeg" alt="Black Classic Watch">
+
+<div class="card-body text-center">
+
+<h5>Black Classic Edition</h5>
+
+<p class="price">PKR 24,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Black Classic Edition','24000','../assets/images/14.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 15 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/15.jpeg" alt="Mens Luxury Watch">
+
+<div class="card-body text-center">
+
+<h5>Men's Luxury Watch</h5>
+
+<p class="price">PKR 38,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Mens Luxury Watch','38000','../assets/images/15.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 16 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/16.jpeg" class="w-" alt="Fashion Watch">
+
+<div class="card-body text-center">
+
+<h5>Fashion Edition</h5>
+
+<p class="price">PKR 17,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Fashion Edition','17000','../assets/images/16.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 17 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/17.jpeg" alt="Smart Sport Watch">
+
+<div class="card-body text-center">
+
+<h5>Smart Sport Watch</h5>
+
+<p class="price">PKR 21,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Smart Sport Watch','21000','../assets/images/17.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- WATCH 18 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card product-card">
+
+<img src="../assets/images/18.jpeg" alt="Alberto Royal Watch">
+
+<div class="card-body text-center">
+
+<h5>Alberto Royal Edition</h5>
+
+<p class="price">PKR 45,000</p>
+
+<button class="btn btn-gold w-100"
+onclick="viewDetails('Alberto Royal Edition','45000','../assets/images/18.jpeg')">
+
+View Details
+
+</button>
+
+</div>
+</div>
+</div>
+
+
+</div>
+</div>
+
+
+<!-- DETAILS MODAL -->
+
+<div class="modal fade" id="detailsModal" tabindex="-1">
+
+<div class="modal-dialog modal-lg modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">Product Details</h5>
+
+<button type="button"
+class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<img id="detailImage"
+class="modal-img"
+alt="Watch Details">
+
+</div>
+
+<div class="col-md-6">
+
+<h3 id="detailName"></h3>
+
+<h4 class="price" id="detailPrice"></h4>
+
+<h5>Product Description</h5>
+
+<p id="detailDescription"></p>
+
+<h5>Specifications</h5>
+
+<ul>
+<li>Premium Design</li>
+<li>Elegant Style</li>
+<li>Comfortable Strap</li>
+<li>High Quality Finish</li>
+</ul>
+
+<button class="btn btn-gold w-100"
+onclick="addToCart()">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h4>ALBERTO WATCHES</h4>
+
+<p>Luxury Timepieces | Quality | Elegance</p>
+
+<p>© 2026 Alberto Watch Company</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// VIEW DETAILS FUNCTION
+
+function viewDetails(name, price, image) {
+
+document.getElementById("detailName").innerText = name;
+
+document.getElementById("detailPrice").innerText =
+"PKR " + Number(price).toLocaleString("en-PK");
+
+document.getElementById("detailImage").src = image;
+
+document.getElementById("detailDescription").innerText =
+"Discover the beauty of " + name +
+". A stylish timepiece designed for elegance, comfort and everyday use.";
+
+const modal = new bootstrap.Modal(
+document.getElementById("detailsModal")
+);
+
+modal.show();
+
+}
+
+
+// ADD TO CART
+
+function addToCart() {
+
+alert("Thank you for choosing Alberto Watches!");
+
+}
+
+</script>
 
 </body>
-
 </html>
