@@ -4,592 +4,626 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vintage Watches</title>
+    <title>Alberto Watch Company | Vintage</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/logoooo.jpg">
+    <link rel="shortcut icon" href="../assets/images/logoooo.jpg">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://kit.fontawesome.com/6df2a31485.js" crossorigin="anonymous"></script>
 </head>
 
 <body style="background-color: black;">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navdar" style="height: 90px;">
+
+    <body class="bg-dark">
+
+
+
+
+        <nav class="navbar navbar-expand-lg navbar-dark " id="navdar" style="height: 90px;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"></a>
+                <a href=""><img src="../assets/images/fhd.png" alt="Alberto Clock Logo" height="90"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topnavContent"
+                    aria-controls="topnavContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="topnavContent">
+                    <div class="d-flex gap-3" id="searchbar"
+                        style=" align-items: center; justify-content: center; margin-left: 20px;">
+                        <input class="form-control ms-5" id="search" type="search" placeholder="Search for watches"
+                            aria-label="Search">
+                        <button class="btn" id="btn-button" type="submit"><i
+                                class="fa-solid fa-magnifying-glass"></i></button>
+                    </div>
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item mx-2 me-2">
+                            <strong><a class="nav-link" href="#"><i id="icons"
+                                        class="fa-solid fa-users"></i></a></strong>
+                        </li>
+                        <li class="nav-item mx-2 me-2">
+                            <strong><a class="nav-link" href="#"><i id="icons"
+                                        class="fa-solid fa-map-location-dot"></i></a></strong>
+                        </li>
+                        <li class="nav-item mx-2 me-2">
+                            <strong><a class="nav-link" href="#"><i id="icons"
+                                        class="fa-solid fa-cart-shopping"></i></a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <nav class="navbar navbar-expand-lg navbar-dark" id="navvbar" style=" background-color:#c19e65" ;>
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainnavContent"
+                    aria-controls="mainnavContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainnavContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0" style="gap: 50px;">
+                        <li class="nav-item">
+                            <strong><a class="nav-link active text-black " aria-current="page"
+                                    href="#">Home</a></strong>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-black" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <strong>Products</strong>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-dark" href="#">Vintage Watches</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Luxury Watches</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Smart Watches</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-" href="#">View All Products -></a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <strong><a class="nav-link text-black" href="#">About Us</a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <strong><a class="nav-link text-black" href="#">Contact Us</a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <strong><a class="nav-link text-black" href="#">Technology</a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <strong><a class="nav-link text-black" href="#">Store Locator</a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <strong><a class="nav-link text-black" href="#">Support</a></strong>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+
+        <div class="vintage-content" style="position: relative; height: 500px; overflow: hidden;">
+            <img src="../assets/images/Vintage Golden Watch.png" alt="Vintage watch collection"
+                style="width: 100%; height: 100%; object-fit: cover;">
+
+            <h1 class="head1"
+                style="position: absolute; top: 150px; left: 5%; z-index: 2; margin: 0; color: #d4af37; text-align: left; text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); width: 90%;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="feather feather-watch">
+                    <circle cx="12" cy="12" r="7" />
+                    <polyline points="12 9 12 12 13.5 13.5" />
+                    <path
+                        d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83" />
+                </svg>Vintage Collection<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" class="feather feather-watch">
+                    <circle cx="12" cy="12" r="7" />
+                    <polyline points="12 9 12 12 13.5 13.5" />
+                    <path
+                        d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83" />
+                </svg>
+            </h1>
+
+            <h5 class="head2"
+                style="position: absolute; top: 200px; left: 5%; z-index: 2; margin: 0; color: #d4af37; text-align: left; text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); width: 90%;">
+                -----Timeless Designs, Classic Heritage-----</h5>
+        </div>
+
+
+
+
+        <h1 class="head3" style="margin-top: 30px;">-----Latest Collections-----</h1>
         <div class="container-fluid">
-            <a class="navbar-brand" href="#"></a>
-            <a href=""><img style="margin-top: 8px;" src="../assets/images/Alberto Clock Luxury Gold Emblem.png"
-                    alt="Alberto Clock Logo" height="90"></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNavbarContent"
-                aria-controls="topNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="topNavbarContent">
-                <div class="d-flex gap-3" id="searchbar"
-                    style=" align-items: center; justify-content: center; margin-left: 20px;">
-                    <input class="form-control ms-5" id="search" style="width: 400px;" type="search"
-                        placeholder="Search for watches" aria-label="Search">
-                    <button class="btn btn-outline-warning" type="submit">Search</button>
-                </div>
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item mx-2 me-2">
-                        <strong><a class="nav-link" href="#"><i id="icons" class="fa-solid fa-users"></i></a></strong>
-                    </li>
-                    <li class="nav-item mx-2 me-2">
-                        <strong><a class="nav-link" href="#"><i id="icons"
-                                    class="fa-solid fa-map-location-dot"></i></a></strong>
-                    </li>
-                    <li class="nav-item mx-2 me-2">
-                        <strong><a class="nav-link" href="#"><i id="icons"
-                                    class="fa-solid fa-cart-shopping"></i></a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-
-    <nav class="navbar navbar-expand-lg navbar-dark" id="navvbar" style=" background-color: rgb(197, 196, 194);">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#"></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarContent"
-                aria-controls="mainNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="mainNavbarContent">
-                <ul class="navbar-nav mx-auto mb-2 mb-lg-0" style="gap: 50px;">
-                    <li class="nav-item">
-                        <strong><a class="nav-link active text-dark " aria-current="page" href="#">Home</a></strong>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            <strong>Products</strong>
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item text-dark" href="#">Vintage Watches</a></li>
-                            <li><a class="dropdown-item text-dark" href="#">Luxury Watches</a></li>
-                            <li><a class="dropdown-item text-dark" href="#">Smart Watches</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item text-dark" href="#">View All Products -></a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <strong><a class="nav-link text-dark" href="#">About Us</a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <strong><a class="nav-link text-dark" href="#">Contact Us</a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <strong><a class="nav-link text-dark" href="#">Technology</a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <strong><a class="nav-link text-dark" href="#">Store Locator</a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <strong><a class="nav-link text-dark" href="#">Support</a></strong>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"></a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-
-
-    <div class="vintage-content" style="position: relative; height: 500px; overflow: hidden;">
-        <img src="../assets/images/Vintage Golden Watch.png" alt="Vintage watch collection"
-            style="width: 100%; height: 100%; object-fit: cover;">
-
-        <h1 class="head1"
-            style="position: absolute; top: 150px; left: 5%; z-index: 2; margin: 0; color: #d4af37; text-align: left; text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); width: 90%;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="feather feather-watch">
-                <circle cx="12" cy="12" r="7" />
-                <polyline points="12 9 12 12 13.5 13.5" />
-                <path
-                    d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83" />
-            </svg>Vintage Collection<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="feather feather-watch">
-                <circle cx="12" cy="12" r="7" />
-                <polyline points="12 9 12 12 13.5 13.5" />
-                <path
-                    d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83" />
-            </svg>
-        </h1>
-
-        <h5 class="head2"
-            style="position: absolute; top: 200px; left: 5%; z-index: 2; margin: 0; color: #d4af37; text-align: left; text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); width: 90%;">
-            -----Timeless Designs, Classic Heritage-----</h5>
-    </div>
-
-
-
-
-    <h1 class="head3" style="margin-top: 30px;">-----Latest Collections-----</h1>
-    <div class="container-fluid">
-        <div class="row">
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
-                <div class="col">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card1.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Golden Crown Chrono</h5>
-                            <p class="card-text">The golden bracelet and crystal-studded bezel give this watch a
-                                stunning look.
-                                The cream dial with Roman numerals and 3 chronograph sub-dials looks very classy.
-                                A perfect statement piece for parties and special occasions.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal1">
-                                View Details
-                            </button>
+            <div class="row">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
+                    <div class="col">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card1.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Golden Crown Chrono</h5>
+                                <p class="card-text">The golden bracelet and crystal-studded bezel give this watch a
+                                    stunning look.
+                                    The cream dial with Roman numerals and 3 chronograph sub-dials looks very classy.
+                                    A perfect statement piece for parties and special occasions.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal1">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card2.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Sunlit Elegance</h5>
+                                <p class="card-text">Small crystal markers on the simple gold dial add a soft sparkle.
+                                    The slim, polished gold strap pairs effortlessly with every outfit.
+                                    A minimal and graceful choice for everyday wear.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal2">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card3.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-center">Rose Noir Chrono</h5>
+                                <p class="card-text">The combination of a dark dial and rose gold finish is bold and
+                                    stylish.
+                                    The crystal bezel adds an extra touch of glamour to this watch.
+                                    For those who prefer to look distinctive and unique.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal3">
+                                    View Details
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card2.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Sunlit Elegance</h5>
-                            <p class="card-text">Small crystal markers on the simple gold dial add a soft sparkle.
-                                The slim, polished gold strap pairs effortlessly with every outfit.
-                                A minimal and graceful choice for everyday wear.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal2">
-                                View Details
-                            </button>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card4.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Two-Tone Royale</h5>
+                                <p class="card-text">The silver and gold dual-tone strap gives this watch its
+                                    distinctive
+                                    identity.
+                                    The white dial and sparkling bezel create a fresh and luxurious look.
+                                    A versatile watch that fits every occasion, from the office to the evening.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal4">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card5.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Midnight Gold</h5>
+                                <p class="card-text">The contrast of the deep black dial and golden hands looks
+                                    striking.
+                                    A clean, simple design with no extra embellishments for a modern feel.
+                                    It pairs beautifully with both formal and casual looks.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal5">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card6.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Diamond Dust</h5>
+                                <p class="card-text">The entire dial sparkles with small crystals that shine beautifully
+                                    in
+                                    the light.
+                                    The gold bracelet and crystal bezel give this watch an ultimate glam look.
+                                    The best option for a gift or to treat yourself.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal6">
+                                    View Details
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card3.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title text-center">Rose Noir Chrono</h5>
-                            <p class="card-text">The combination of a dark dial and rose gold finish is bold and
-                                stylish.
-                                The crystal bezel adds an extra touch of glamour to this watch.
-                                For those who prefer to look distinctive and unique.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal3">
-                                View Details
-                            </button>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card7.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Rose Gold Radiance</h5>
+                                <p class="card-text">The soft rose gold tone and crystal bezel create a romantic and
+                                    elegant
+                                    feel.
+                                    With chronograph sub-dials and a date window, it is both stylish and practical.
+                                    A watch that earns compliments at every occasion.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal7">
+                                    View Details
+                                </button>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card4.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Two-Tone Royale</h5>
-                            <p class="card-text">The silver and gold dual-tone strap gives this watch its distinctive
-                                identity.
-                                The white dial and sparkling bezel create a fresh and luxurious look.
-                                A versatile watch that fits every occasion, from the office to the evening.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal4">
-                                View Details
-                            </button>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card8.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Silver Gold Luxe</h5>
+                                <p class="card-text">The two-tone bracelet and crystal bezel give this watch a premium
+                                    and
+                                    graceful appearance.
+                                    Roman numerals on the cream dial provide a timeless, classic touch.
+                                    A watch that never looks outdated.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal8">
+                                    View Details
+                                </button>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card5.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Midnight Gold</h5>
-                            <p class="card-text">The contrast of the deep black dial and golden hands looks striking.
-                                A clean, simple design with no extra embellishments for a modern feel.
-                                It pairs beautifully with both formal and casual looks.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal5">
-                                View Details
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card6.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Diamond Dust</h5>
-                            <p class="card-text">The entire dial sparkles with small crystals that shine beautifully in
-                                the light.
-                                The gold bracelet and crystal bezel give this watch an ultimate glam look.
-                                The best option for a gift or to treat yourself.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal6">
-                                View Details
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto" style="width: 85%;">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card7.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Rose Gold Radiance</h5>
-                            <p class="card-text">The soft rose gold tone and crystal bezel create a romantic and elegant
-                                feel.
-                                With chronograph sub-dials and a date window, it is both stylish and practical.
-                                A watch that earns compliments at every occasion.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal7">
-                                View Details
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card8.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Silver Gold Luxe</h5>
-                            <p class="card-text">The two-tone bracelet and crystal bezel give this watch a premium and
-                                graceful appearance.
-                                Roman numerals on the cream dial provide a timeless, classic touch.
-                                A watch that never looks outdated.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal8">
-                                View Details
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 collection-card effect-2">
-                        <img src="../assets/images/Card9.png" class="card-img-top" alt="...">
-                        <div class="card-body text-center">
-                            <h5 class="card-title">Tortoise Gold Classic</h5>
-                            <p class="card-text">The tortoiseshell-patterned dial gives this watch a unique and artistic
-                                look.
-                                With a gold strap and Roman numerals, it retains vintage charm.
-                                Perfect for those who have a distinct and unique taste.</p>
-                            <button type="button" class="btn btn-warning" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal9">
-                                View Details
-                            </button>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 collection-card effect-2">
+                            <img src="../assets/images/Card9.png" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Tortoise Gold Classic</h5>
+                                <p class="card-text">The tortoiseshell-patterned dial gives this watch a unique and
+                                    artistic
+                                    look.
+                                    With a gold strap and Roman numerals, it retains vintage charm.
+                                    Perfect for those who have a distinct and unique taste.</p>
+                                <button type="button" class="btn btn-warning" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal9">
+                                    View Details
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
 
 
-    <!-- Modal No 1 started -->
+        <!-- Modal No 1 started -->
 
-    <!-- Button trigger modal -->
+        <!-- Button trigger modal -->
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel1">Golden Crown Chrono</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card1.png" class="img-fluid rounded"
-                                alt="Golden Crown Chrono"></div>
-                        <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
-                            <p>The golden bracelet and crystal-studded bezel give this watch a stunning look. The cream
-                                dial with Roman numerals and 3 chronograph sub-dials looks very classy. A perfect
-                                statement piece for parties and special occasions.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel1">Golden Crown Chrono</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card1.png" class="img-fluid rounded"
+                                    alt="Golden Crown Chrono"></div>
+                            <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
+                                <p>The golden bracelet and crystal-studded bezel give this watch a stunning look. The
+                                    cream
+                                    dial with Roman numerals and 3 chronograph sub-dials looks very classy. A perfect
+                                    statement piece for parties and special occasions.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Modal No 1 End -->
+        <!-- Modal No 1 End -->
 
-    <!-- Modal No 2 Started -->
+        <!-- Modal No 2 Started -->
 
-    <!-- Button trigger modal -->
-    <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel2">Sunlit Elegance</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card2.png" class="img-fluid rounded"
-                                alt="Sunlit Elegance"></div>
-                        <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
-                            <p>Small crystal markers on the simple gold dial add a soft sparkle. The slim, polished gold
-                                strap pairs effortlessly with every outfit. A minimal and graceful choice for everyday
-                                wear.</p>
+        <!-- Button trigger modal -->
+        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel2">Sunlit Elegance</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card2.png" class="img-fluid rounded"
+                                    alt="Sunlit Elegance"></div>
+                            <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
+                                <p>Small crystal markers on the simple gold dial add a soft sparkle. The slim, polished
+                                    gold
+                                    strap pairs effortlessly with every outfit. A minimal and graceful choice for
+                                    everyday
+                                    wear.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Modal No 2 End -->
-
-
-    <!-- Modal no 3 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal No 2 End -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel3" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel3">Rose Noir Chrono</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card3.png" class="img-fluid rounded"
-                                alt="Rose Noir Chrono"></div>
-                        <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
-                            <p>The combination of a dark dial and rose gold finish is bold and stylish. The crystal
-                                bezel adds an extra touch of glamour to this watch. For those who prefer to look
-                                distinctive and unique.</p>
+        <!-- Modal no 3 started -->
+        <!-- Button trigger modal -->
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel3"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel3">Rose Noir Chrono</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card3.png" class="img-fluid rounded"
+                                    alt="Rose Noir Chrono"></div>
+                            <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
+                                <p>The combination of a dark dial and rose gold finish is bold and stylish. The crystal
+                                    bezel adds an extra touch of glamour to this watch. For those who prefer to look
+                                    distinctive and unique.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal no 3 end -->
+        <!-- Modal no 3 end -->
 
 
 
-    <!-- Modal No 4 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal No 4 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel4" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel4">Two-Tone Royale</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card4.png" class="img-fluid rounded"
-                                alt="Two-Tone Royale"></div>
-                        <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
-                            <p>The silver and gold dual-tone strap gives this watch its distinctive identity. The white
-                                dial and sparkling bezel create a fresh and luxurious look. A versatile watch that fits
-                                every occasion, from the office to the evening.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel4"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel4">Two-Tone Royale</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card4.png" class="img-fluid rounded"
+                                    alt="Two-Tone Royale"></div>
+                            <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
+                                <p>The silver and gold dual-tone strap gives this watch its distinctive identity. The
+                                    white
+                                    dial and sparkling bezel create a fresh and luxurious look. A versatile watch that
+                                    fits
+                                    every occasion, from the office to the evening.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal NO 4 end -->
+        <!-- Modal NO 4 end -->
 
 
 
-    <!-- Modal No 5 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal No 5 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal5" tabindex="-1" aria-labelledby="exampleModalLabel5" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel5">Midnight Gold</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card5.png" class="img-fluid rounded"
-                                alt="Midnight Gold"></div>
-                        <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
-                            <p>The contrast of the deep black dial and golden hands looks striking. A clean, simple
-                                design with no extra embellishments for a modern feel. It pairs beautifully with both
-                                formal and casual looks.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal5" tabindex="-1" aria-labelledby="exampleModalLabel5"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel5">Midnight Gold</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card5.png" class="img-fluid rounded"
+                                    alt="Midnight Gold"></div>
+                            <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
+                                <p>The contrast of the deep black dial and golden hands looks striking. A clean, simple
+                                    design with no extra embellishments for a modern feel. It pairs beautifully with
+                                    both
+                                    formal and casual looks.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal no 5 end -->
+        <!-- Modal no 5 end -->
 
 
 
-    <!-- Modal no 6 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal no 6 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal6" tabindex="-1" aria-labelledby="exampleModalLabel6" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel6">Diamond Dust</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card6.png" class="img-fluid rounded"
-                                alt="Diamond Dust"></div>
-                        <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
-                            <p>The entire dial sparkles with small crystals that shine beautifully in the light. The
-                                gold bracelet and crystal bezel give this watch an ultimate glam look. The best option
-                                for a gift or to treat yourself.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal6" tabindex="-1" aria-labelledby="exampleModalLabel6"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel6">Diamond Dust</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card6.png" class="img-fluid rounded"
+                                    alt="Diamond Dust"></div>
+                            <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
+                                <p>The entire dial sparkles with small crystals that shine beautifully in the light. The
+                                    gold bracelet and crystal bezel give this watch an ultimate glam look. The best
+                                    option
+                                    for a gift or to treat yourself.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal no 6 end -->
+        <!-- Modal no 6 end -->
 
 
 
-    <!-- Modal no 7 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal no 7 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal7" tabindex="-1" aria-labelledby="exampleModalLabel7" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel7">Rose Gold Radiance</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card7.png" class="img-fluid rounded"
-                                alt="Rose Gold Radiance"></div>
-                        <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
-                            <p>The soft rose gold tone and crystal bezel create a romantic and elegant feel. With
-                                chronograph sub-dials and a date window, it is both stylish and practical. A watch that
-                                earns compliments at every occasion.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal7" tabindex="-1" aria-labelledby="exampleModalLabel7"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel7">Rose Gold Radiance</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card7.png" class="img-fluid rounded"
+                                    alt="Rose Gold Radiance"></div>
+                            <div class="col-md-7"><span class="badge bg-success mb-2">In Stock</span>
+                                <p>The soft rose gold tone and crystal bezel create a romantic and elegant feel. With
+                                    chronograph sub-dials and a date window, it is both stylish and practical. A watch
+                                    that
+                                    earns compliments at every occasion.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal no 7 end -->
+        <!-- Modal no 7 end -->
 
 
 
-    <!-- Modal no 8 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal no 8 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal8" tabindex="-1" aria-labelledby="exampleModalLabel8" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel8">Silver Gold Luxe</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card8.png" class="img-fluid rounded"
-                                alt="Silver Gold Luxe"></div>
-                        <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
-                            <p>The two-tone bracelet and crystal bezel give this watch a premium and graceful
-                                appearance. Roman numerals on the cream dial provide a timeless, classic touch. A watch
-                                that never looks outdated.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal8" tabindex="-1" aria-labelledby="exampleModalLabel8"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel8">Silver Gold Luxe</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card8.png" class="img-fluid rounded"
+                                    alt="Silver Gold Luxe"></div>
+                            <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
+                                <p>The two-tone bracelet and crystal bezel give this watch a premium and graceful
+                                    appearance. Roman numerals on the cream dial provide a timeless, classic touch. A
+                                    watch
+                                    that never looks outdated.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Modal no 8 end -->
+        <!-- Modal no 8 end -->
 
 
-    <!-- Modal no 9 started -->
-    <!-- Button trigger modal -->
+        <!-- Modal no 9 started -->
+        <!-- Button trigger modal -->
 
 
-    <!-- Modal -->
-    <div class="modal fade" id="exampleModal9" tabindex="-1" aria-labelledby="exampleModalLabel9" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel9">Tortoise Gold Classic</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row align-items-center g-3">
-                        <div class="col-md-5"><img src="../assets/images/Card9.png" class="img-fluid rounded"
-                                alt="Tortoise Gold Classic"></div>
-                        <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
-                            <p>The tortoiseshell-patterned dial gives this watch a unique and artistic look. With a gold
-                                strap and Roman numerals, it retains vintage charm. Perfect for those who have a
-                                distinct and unique taste.</p>
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal9" tabindex="-1" aria-labelledby="exampleModalLabel9"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel9">Tortoise Gold Classic</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-5"><img src="../assets/images/Card9.png" class="img-fluid rounded"
+                                    alt="Tortoise Gold Classic"></div>
+                            <div class="col-md-7"><span class="badge bg-danger mb-2">Out of Stock</span>
+                                <p>The tortoiseshell-patterned dial gives this watch a unique and artistic look. With a
+                                    gold
+                                    strap and Roman numerals, it retains vintage charm. Perfect for those who have a
+                                    distinct and unique taste.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-warning">Buy Now</button>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-warning">Buy Now</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Modal -->
+        <!-- Modal -->
 
-    <!-- Modal no 9 end -->
-
+        <!-- Modal no 9 end -->
 
 
 
@@ -599,9 +633,10 @@
 
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
-</body>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+    </body>
 
 </html>
