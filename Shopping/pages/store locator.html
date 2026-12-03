@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberto Watches | Store Locator</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* =====================================
+   ALBERTO WATCHES - LUXURY STORE LOCATOR
+===================================== */
+
+:root {
+    --gold: #c9a45c;
+    --gold-light: #e8cc8c;
+    --black: #080808;
+    --dark: #111111;
+    --dark-card: #171717;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.custom-navbar {
+    background: rgba(5, 5, 5, 0.97);
+    min-height: 85px;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-family: 'Cinzel', serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: white !important;
+}
+
+.navbar-brand span {
+    color: var(--gold);
+}
+
+.navbar-nav {
+    gap: 18px;
+}
+
+.nav-link {
+    color: #ddd !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold) !important;
+}
+
+.nav-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #080808;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 650px;
+    height: 85vh;
+    max-height: 850px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+    url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1920')
+    center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.95) 0%,
+        rgba(0,0,0,0.75) 45%,
+        rgba(0,0,0,0.25) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-small,
+.section-subtitle {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(38px, 5.5vw, 72px);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: #d0d0d0;
+    max-width: 490px;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #080808;
+    text-decoration: none;
+    padding: 17px 32px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.4s;
+    border: 1px solid var(--gold);
+}
+
+.gold-btn:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-4px);
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-section {
+    padding: 110px 0;
+    background: #101010;
+}
+
+.about-section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(27px, 4vw, 43px);
+    line-height: 1.5;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.about-section h2 span {
+    color: var(--gold);
+}
+
+.about-text {
+    max-width: 720px;
+    margin: auto;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 2.1;
+}
+
+/* =====================================
+   STORE SECTION
+===================================== */
+
+.store-section {
+    padding: 110px 0;
+    background:
+    radial-gradient(circle at top, #222 0%, #090909 65%);
+}
+
+.section-heading {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: var(--gold);
+}
+
+.store-section .text-light {
+    color: #aaa !important;
+    font-size: 14px;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    background: #181818;
+    padding: 35px;
+    border: 1px solid rgba(201,164,92,0.35);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+    margin-top: 45px;
+}
+
+.search-box label {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.search-box .form-control,
+.search-box .form-select {
+    background-color: #0d0d0d;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 0;
+    min-height: 55px;
+    padding: 12px 15px;
+    font-size: 13px;
+}
+
+.search-box .form-control:focus,
+.search-box .form-select:focus {
+    background-color: #0d0d0d;
+    color: white;
+    border-color: var(--gold);
+    box-shadow: 0 0 10px rgba(201,164,92,0.2);
+}
+
+.search-box .form-control::placeholder {
+    color: #777;
+}
+
+.search-box .form-select option {
+    background: #111;
+    color: white;
+}
+
+.search-btn {
+    background: var(--gold);
+    color: black;
+    border: 1px solid var(--gold);
+    min-height: 55px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+/* =====================================
+   STORE CARDS
+===================================== */
+
+.store-card {
+    background: var(--dark-card);
+    height: 100%;
+    min-height: 560px;
+    border: 1px solid rgba(255,255,255,0.08);
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.store-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 45px rgba(201,164,92,0.12);
+}
+
+.store-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: 0.6s ease;
+}
+
+.store-card:hover img {
+    transform: scale(1.07);
+}
+
+.store-info {
+    padding: 28px 25px;
+}
+
+.store-tag {
+    display: inline-block;
+    background: rgba(201,164,92,0.13);
+    color: var(--gold);
+    padding: 8px 13px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.store-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.store-info > p {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 43px;
+    margin-bottom: 22px;
+}
+
+.store-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #333;
+    padding: 13px 0;
+    font-size: 11px;
+}
+
+.store-detail span {
+    color: #999;
+}
+
+.store-detail strong {
+    color: #eee;
+    font-size: 11px;
+    text-align: right;
+}
+
+.direction-btn {
+    display: block;
+    text-align: center;
+    background: var(--gold);
+    color: #080808;
+    text-decoration: none;
+    padding: 15px 10px;
+    margin-top: 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.direction-btn:hover {
+    background: white;
+    color: black;
+}
+
+/* =====================================
+   FEATURE SECTION
+===================================== */
+
+.feature-section {
+    background: #111;
+    padding: 90px 0;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+}
+
+.feature-box {
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-8px);
+}
+
+.feature-box h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 48px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.feature-box h4 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.feature-box p {
+    color: #999;
+    font-size: 13px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: #050505;
+    padding: 80px 0 25px;
+    border-top: 1px solid rgba(201,164,92,0.3);
+}
+
+.footer-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.footer-logo span {
+    color: var(--gold);
+}
+
+.footer p {
+    color: #999;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.footer h5 {
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.footer a {
+    display: block;
+    color: #aaa;
+    font-size: 13px;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.footer hr {
+    border-color: #444;
+    margin: 45px 0 25px;
+}
+
+.copyright {
+    text-align: center;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+
+    .custom-navbar {
+        padding: 15px 0;
+    }
+
+    .navbar-nav {
+        padding-top: 20px;
+        align-items: flex-start !important;
+        gap: 10px;
+    }
+
+    .nav-btn {
+        margin-top: 10px;
+    }
+
+    .hero {
+        height: 650px;
+        min-height: 550px;
+        background-position: 60% center;
+    }
+
+    .search-box {
+        padding: 25px;
+    }
+
+    .store-card {
+        min-height: 540px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .hero {
+        height: 600px;
+        min-height: 500px;
+        text-align: center;
+        background-position: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 13px;
+    }
+
+    .hero-small,
+    .section-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .about-section,
+    .store-section {
+        padding: 75px 0;
+    }
+
+    .search-box {
+        padding: 22px;
+    }
+
+    .store-card {
+        min-height: auto;
+    }
+
+    .store-card img {
+        height: 240px;
+    }
+
+    .feature-section {
+        padding: 60px 0;
+    }
+
+    .footer {
+        padding: 60px 0 25px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .hero {
+        height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .gold-btn {
+        padding: 15px 20px;
+        font-size: 10px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .store-info {
+        padding: 23px 18px;
+    }
+
+    .store-info h3 {
+        font-size: 19px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            ALBERTO <span>WATCHES</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="#stores">Our Stores</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                <li class="nav-item ms-lg-3">
+                    <a href="#stores" class="nav-btn">Find A Store</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <p class="hero-small">THE WORLD OF TIMELESS LUXURY</p>
+
+        <h1>FIND YOUR NEAREST<br>
+            <span>ALBERTO STORE</span>
+        </h1>
+
+        <p class="hero-description">
+            Discover the world of Alberto Watches.
+            Explore our exclusive boutiques and experience
+            luxury craftsmanship.
+        </p>
+
+        <a href="#stores" class="gold-btn">EXPLORE OUR STORES</a>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+    <div class="container text-center">
+        <p class="section-subtitle">ALBERTO EXPERIENCE</p>
+
+        <h2>TIMELESS ELEGANCE,<br>
+            <span>EXCEPTIONAL SERVICE</span>
+        </h2>
+
+        <p class="about-text">
+            Alberto Watches brings together timeless design,
+            premium craftsmanship and exceptional quality.
+            Visit our stores and discover a collection
+            designed for those who appreciate true luxury.
+        </p>
+    </div>
+</section>
+
+
+<!-- STORE LOCATOR -->
+<section class="store-section" id="stores">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-subtitle">DISCOVER OUR BOUTIQUES</p>
+            <h2 class="section-heading">FIND A <span>STORE</span></h2>
+            <p class="text-light">
+                Explore Alberto Watches stores across Pakistan.
+            </p>
+        </div>
+
+        <!-- SEARCH BOX -->
+        <div class="search-box">
+            <div class="row g-3 align-items-center">
+
+                <div class="col-lg-5">
+                    <label>YOUR CITY</label>
+                    <input type="text" class="form-control"
+                    placeholder="Enter your city">
+                </div>
+
+                <div class="col-lg-4">
+                    <label>STORE TYPE</label>
+                    <select class="form-select">
+                        <option>All Stores</option>
+                        <option>Luxury Boutique</option>
+                        <option>Flagship Store</option>
+                    </select>
+                </div>
+
+                <div class="col-lg-3">
+                    <label>&nbsp;</label>
+                    <button class="search-btn w-100">
+                        SEARCH STORES
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- STORE CARDS -->
+        <div class="row g-4 mt-4" id="stores">
+
+            <!-- STORE 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="store-card">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800"
+                    alt="Luxury Watch Store">
+
+                    <div class="store-info">
+                        <span class="store-tag">FLAGSHIP STORE</span>
+
+                        <h3>Karachi Boutique</h3>
+
+                        <p>Dolmen Mall, Clifton, Karachi, Pakistan</p>
+
+                        <div class="store-detail">
+                            <span>Opening Hours</span>
+                            <strong>11 AM - 10 PM</strong>
+                        </div>
+
+                        <div class="store-detail">
+                            <span>Contact</span>
+                            <strong>+92 300 1234567</strong>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Dolmen+Mall+Clifton+Karachi"
+                        target="_blank" class="direction-btn">
+                            GET DIRECTIONS ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- STORE 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="store-card">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=800"
+                    alt="Premium Watch Store">
+
+                    <div class="store-info">
+                        <span class="store-tag">LUXURY BOUTIQUE</span>
+
+                        <h3>Lahore Boutique</h3>
+
+                        <p>Packages Mall, Lahore, Pakistan</p>
+
+                        <div class="store-detail">
+                            <span>Opening Hours</span>
+                            <strong>11 AM - 10 PM</strong>
+                        </div>
+
+                        <div class="store-detail">
+                            <span>Contact</span>
+                            <strong>+92 300 1234568</strong>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Packages+Mall+Lahore"
+                        target="_blank" class="direction-btn">
+                            GET DIRECTIONS ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- STORE 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="store-card">
+                    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800"
+                    alt="Luxury Watches">
+
+                    <div class="store-info">
+                        <span class="store-tag">PREMIUM STORE</span>
+
+                        <h3>Islamabad Boutique</h3>
+
+                        <p>Centaurus Mall, Islamabad, Pakistan</p>
+
+                        <div class="store-detail">
+                            <span>Opening Hours</span>
+                            <strong>11 AM - 10 PM</strong>
+                        </div>
+
+                        <div class="store-detail">
+                            <span>Contact</span>
+                            <strong>+92 300 1234569</strong>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Centaurus+Mall+Islamabad"
+                        target="_blank" class="direction-btn">
+                            GET DIRECTIONS ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FEATURE SECTION -->
+<section class="feature-section">
+    <div class="container">
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h2>01</h2>
+                    <h4>PREMIUM QUALITY</h4>
+                    <p>Discover exceptional watch craftsmanship.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h2>02</h2>
+                    <h4>EXCLUSIVE COLLECTION</h4>
+                    <p>Explore our elegant luxury collections.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h2>03</h2>
+                    <h4>PERSONAL SERVICE</h4>
+                    <p>Experience a premium boutique journey.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-5">
+                <h2 class="footer-logo">
+                    ALBERTO <span>WATCHES</span>
+                </h2>
+
+                <p>
+                    Luxury is not just about time.
+                    It is about how you experience every moment.
+                </p>
+            </div>
+
+            <div class="col-lg-3">
+                <h5>QUICK LINKS</h5>
+                <a href="#">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#stores">Find A Store</a>
+            </div>
+
+            <div class="col-lg-4">
+                <h5>CONTACT US</h5>
+                <p>Email: info@albertowatches.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Pakistan</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+            © 2026 Alberto Watches. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
