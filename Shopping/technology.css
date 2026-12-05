@@ -1,0 +1,351 @@
+/* Color Variables: Black, Charcoal, White & Gold */
+:root {
+  --bg-black: #0a0a0a;
+  --bg-charcoal: #181818;
+  --card-dark: #121212;
+  --gold: #c19e65;
+  --gold-hover: #d8b57c;
+  --text-white: #ffffff;
+}
+
+
+
+#brand-logo {
+    height: 85px;
+    transition: transform 0.25s ease;
+}
+
+#brand-logo:hover {
+    transform: scale(1.03);
+}
+
+#navdar {
+    height: 90px;
+    background-color: black;
+}
+
+#navvbar {
+    background-color: #c19e65;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-links {
+    color: black !important;
+    border-radius: 5px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.navbar-links:hover,
+.navbar-links.active {
+    color: #c19e65 !important;
+    background-color: #111111;
+}
+
+.visitor-pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #d8b57c;
+    border-radius: 20px;
+    background-color: #181818;
+    color: #ffffff;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.visitor-pill:hover {
+    border-color: #ffffff;
+    box-shadow: 0 0 10px rgba(216, 181, 124, 0.25);
+}
+
+.header-icon-link {
+    color: #cfb572;
+    transition: color 0.25s ease, transform 0.25s ease;
+    font-size: large;
+}
+
+.header-icon-link:hover {
+    color: #ffffff;
+    transform: translateY(-2px) scale(1.1);
+}
+
+.text-gold {
+    color: #d8b57c;
+}
+
+.bg-gold {
+    color: #d8b57c;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-bottom: 42px; /* Space for fixed bottom ticker */
+}
+
+/* Custom Theme Helpers */
+.bg-black {
+  background-color: var(--bg-black) !important;
+}
+
+.bg-charcoal {
+  background-color: var(--bg-charcoal) !important;
+}
+
+.text-gold {
+  color: var(--gold) !important;
+}
+
+.bg-gold {
+  background-color: var(--gold) !important;
+}
+
+.border-gold {
+  border-color: var(--gold) !important;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 2px;
+}
+
+.gold-divider {
+  width: 90px;
+  height: 2px;
+  background-color: var(--gold);
+  border: none;
+  opacity: 1;
+}
+
+/* Buttons */
+#btn-button {
+    color: #111111;
+    background-color: #d8b57c;
+    border: 1px solid #c19e65;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+#btn-button:hover {
+    color: #c19e65;
+    background-color: #111111;
+    border-color: #c19e65;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
+}
+
+#btn-buton {
+    color:#d8b57c ;
+    background-color: #111111;
+    border: 1px solid #c19e65;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+#btn-buton:hover {
+    color: #111111;
+    background-color: #c19e65;
+    border-color: #c19e65;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
+}
+
+/* Header & Visitor Counter */
+.visitor-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  background-color: var(--bg-charcoal);
+  color: var(--text-white);
+}
+
+.icon-link {
+  color: var(--gold) !important;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.icon-link:hover {
+  color: var(--text-white) !important;
+  transform: scale(1.1);
+}
+
+/* Gold Main Navigation Bar */
+.main-gold-nav {
+  background-color: var(--gold);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.main-gold-nav .nav-link {
+  color: #111111 !important;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.main-gold-nav .nav-link:hover,
+.main-gold-nav .nav-link.active {
+  background-color: #111111;
+  color: var(--gold) !important;
+}
+
+.dropdown-item:hover {
+  background-color: var(--gold);
+  color: #000000 !important;
+}
+
+/* Hero Section */
+.tech-hero {
+  min-height: 62vh;
+  background: linear-gradient(rgba(10, 10, 10, 0.78), rgba(24, 24, 24, 0.92)),
+    url('images/rolex series.jpg') center/cover no-repeat;
+  border-bottom: 1px solid rgba(193, 158, 101, 0.35);
+}
+
+/* Movement & Material Cards */
+.tech-card {
+  background-color: var(--card-dark);
+  border: 1px solid rgba(193, 158, 101, 0.28);
+  border-radius: 8px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+}
+
+.tech-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: rgba(193, 158, 101, 0.12);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Brand Showcase Image Frame */
+.img-frame {
+  border: 1px solid rgba(193, 158, 101, 0.4);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--bg-charcoal);
+}
+
+.img-frame img {
+  height: 320px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.img-frame:hover img {
+  transform: scale(1.04);
+}
+
+/* Comparison Table */
+.table-gold-header th {
+  background-color: var(--gold) !important;
+  color: #000000 !important;
+  font-weight: 700;
+  border-color: #9c7d4b;
+}
+
+/* CTA Box */
+.cta-box {
+  background: linear-gradient(135deg, #111111 0%, #1f1c16 100%);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+}
+
+footer {
+    background-color: #d8b57c;
+}
+
+.links-hover a{
+    color: black;
+    text-decoration: none;
+}
+
+.links-hover a:hover{
+  
+}
+
+#btn-lang {
+  color: #121212;
+  border: 1px solid rgba(17, 17, 17, 0.35);
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+#btn-lang:hover {
+  background-color: #121212;
+  color: #d8b57c;
+}
+
+
+.footer-legal-link {
+  color: #111111;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-legal-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+    transition: all;
+    transition-duration: 0.3s;
+}
+
+ Footer
+.footer-gold {
+  background-color: var(--gold);
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #111111;
+  text-decoration: none;
+  font-weight: 500;
+  transition: padding-left 0.2s ease, color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  padding-left: 5px;
+} 
+
+Bottom Scrolling Ticker
+.bottom-ticker {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #080808;
+  border-top: 1px solid var(--gold);
+  color: #ffffff;
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 1050;
+}
+
+.ticker-track {
+  display: inline-block;
+  padding-left: 100%;
+  animation: tickerScroll 24s linear infinite;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

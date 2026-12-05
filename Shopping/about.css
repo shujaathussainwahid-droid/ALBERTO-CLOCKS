@@ -1,0 +1,262 @@
+
+#brand-logo {
+    height: 85px;
+    transition: transform 0.25s ease;
+}
+
+#brand-logo:hover {
+    transform: scale(1.03);
+}
+
+#navdar {
+    height: 90px;
+    background-color: black;
+}
+
+#navvbar {
+    background-color: #c19e65;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-links {
+    color: black !important;
+    border-radius: 5px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.navbar-links:hover,
+.navbar-links.active {
+    color: #c19e65 !important;
+    background-color: #111111;
+}
+
+.visitor-pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #d8b57c;
+    border-radius: 20px;
+    background-color: #181818;
+    color: #ffffff;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.visitor-pill:hover {
+    border-color: #ffffff;
+    box-shadow: 0 0 10px rgba(216, 181, 124, 0.25);
+}
+
+.header-icon-link {
+    color: #cfb572;
+    transition: color 0.25s ease, transform 0.25s ease;
+    font-size: large;
+}
+
+.header-icon-link:hover {
+    color: #ffffff;
+    transform: translateY(-2px) scale(1.1);
+}
+
+.text-gold {
+    color: #d8b57c;
+}
+
+.bg-gold {
+    color: #d8b57c;
+}
+
+#btn-button {
+    color: #111111;
+    background-color: #d8b57c;
+    border: 1px solid #c19e65;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+#btn-button:hover {
+    color: #c19e65;
+    background-color: #111111;
+    border-color: #c19e65;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
+}
+
+#btn-buton {
+    color:#d8b57c ;
+    background-color: #111111;
+    border: 1px solid #c19e65;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+#btn-buton:hover {
+    color: #111111;
+    background-color: #c19e65;
+    border-color: #c19e65;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
+}
+
+
+
+
+
+
+
+
+/* a {
+     text-decoration: none;
+ }
+
+
+ .breadcrumb-item+.breadcrumb-item::before {
+     color: #d8b57c;
+     content: "/";
+ }
+
+ #searchbar {
+     align-items: center;
+     justify-content: center;
+     margin-left: 20px;
+ }
+
+ #search {
+     width: 400px;
+     background-color: rgb(197, 196, 194);
+ }
+
+ #navdar {
+     height: 90px;
+     background-color: black;
+ }
+
+ #navvbar {
+     background-color:#c19e65;
+ }
+
+ .nav-black {
+     color: black;
+ }
+
+ #links-hover a {
+     color: black;
+     text-decoration: none;
+ }
+
+ #links-hover :hover {
+     color: #ffffff;
+     transition: all;
+     transition-duration: 0.2s;
+     padding-left: 5px;
+     text-decoration: none;
+ }
+
+ .text-gold {
+     color: #d8b57c;
+ }
+
+ .bg-gold {
+     color: #d8b57c;
+ }
+
+ #btn-button {
+     color: #d8b57c;
+     border: 1px solid#d8b57c;
+     background-color: transparent;
+ }
+
+ #btn-button:hover {
+     color: black;
+     background-color: #d8b57c;
+     transition-duration: 0.2s ease;
+ }
+
+ .button-exclusive {
+     color: #deb675;
+     border: 1px solid #deb675;
+     background-color: transparent;
+     font-weight: 400;
+ }
+
+ .button-exclusive:hover {
+     color: black;
+     background-color: #d8b57c;
+     font-weight: 400;
+     transition-duration: 0.2s;
+ }
+
+ footer {
+     background-color: #d8b57c;
+ }
+
+ .card-collection {
+     height: 450px;
+ }
+ */
+
+
+
+
+ footer {
+    background-color: #d8b57c;
+}
+
+.links-hover a{
+    color: black;
+    text-decoration: none;
+}
+
+#btn-lang {
+  color: #121212;
+  border: 1px solid rgba(17, 17, 17, 0.35);
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+#btn-lang:hover {
+  background-color: #121212;
+  color: #d8b57c;
+}
+
+
+.footer-legal-link {
+  color: #111111;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-legal-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+    transition: all;
+    transition-duration: 0.3s;
+}
+
+/* Bottom Scrolling Ticker */
+.bottom-ticker {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #080808;
+  border-top: 1px solid #c19e65;
+  color: #ffffff;
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 1050;
+}
+
+.ticker-track {
+  display: inline-block;
+  padding-left: 100%;
+  animation: tickerScroll 24s linear infinite;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
