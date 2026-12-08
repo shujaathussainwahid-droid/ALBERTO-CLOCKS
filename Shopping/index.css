@@ -192,9 +192,18 @@ footer {
     background-color: #d8b57c;
 }
 
-.links-hover a {
+.links-hover a{
     color: black;
     text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.links-hover a:hover{
+  color: #ffffff;
+  background: #080808;
+  border-radius: 5px;
+  padding-left: 3px;
+  padding-right: 3px;
 }
 
 #btn-lang {
