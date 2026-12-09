@@ -3,8 +3,8 @@
   --bg-black: #0a0a0a;
   --bg-charcoal: #181818;
   --card-dark: #121212;
-  --gold: #c19e65;
-  --gold-hover: #d8b57c;
+  --gold: #d4af37;
+  --gold-hover: #d4af37;
   --text-white: #ffffff;
 }
 
@@ -25,7 +25,7 @@
 }
 
 #navvbar {
-    background-color: #c19e65;
+    background-color: #d4af37;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
 }
 
@@ -37,14 +37,14 @@
 
 .navbar-links:hover,
 .navbar-links.active {
-    color: #c19e65 !important;
+    color: #d4af37 !important;
     background-color: #111111;
 }
 
 .visitor-pill {
     display: inline-block;
     padding: 6px 14px;
-    border: 1px solid #d8b57c;
+    border: 1px solid #d4af37;
     border-radius: 20px;
     background-color: #181818;
     color: #ffffff;
@@ -68,11 +68,11 @@
 }
 
 .text-gold {
-    color: #d8b57c;
+    color: #d4af37;
 }
 
 .bg-gold {
-    color: #d8b57c;
+    color: #d4af37;
 }
 
 body {
@@ -118,32 +118,32 @@ body {
 /* Buttons */
 #btn-button {
     color: #111111;
-    background-color: #d8b57c;
-    border: 1px solid #c19e65;
+    background-color: #d4af37;
+    border: 1px solid #d4af37;
     font-weight: 600;
     transition: all 0.25s ease;
 }
 
 #btn-button:hover {
-    color: #c19e65;
+    color: #d4af37;
     background-color: #111111;
-    border-color: #c19e65;
+    border-color: #d4af37;
     transform: translateY(-2px);
     box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
 }
 
 #btn-buton {
-    color:#d8b57c ;
+    color:#d4af37 ;
     background-color: #111111;
-    border: 1px solid #c19e65;
+    border: 1px solid #d4af37;
     font-weight: 600;
     transition: all 0.25s ease;
 }
 
 #btn-buton:hover {
     color: #111111;
-    background-color: #c19e65;
-    border-color: #c19e65;
+    background-color: #d4af37;
+    border-color: #d4af37;
     transform: translateY(-2px);
     box-shadow: 0 5px 14px rgba(216, 181, 124, 0.25);
 }
@@ -261,7 +261,7 @@ body {
 }
 
 footer {
-    background-color: #d8b57c;
+    background-color: #d4af37;
 }
 
 .links-hover a{
@@ -287,7 +287,7 @@ footer {
 
 #btn-lang:hover {
   background-color: #121212;
-  color: #d8b57c;
+  color: #d4af37;
 }
 
 

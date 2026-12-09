@@ -85,11 +85,11 @@
    }
 
    #icons {
-       color: #c19e65;
+       color: #d4af37;
    }
 
    .breadcrumb-item+.breadcrumb-item::before {
-       color: #c19e65;
+       color: #d4af37;
        content: "/";
    }
 
@@ -122,38 +122,42 @@
    }
 
    #links-hover :hover {
+<<<<<<< HEAD
        color: #c19e65;
+=======
+       color:#d4af37;
+>>>>>>> e58ae79157aade3fb1ae24b0d38f58894529170c
        transition: all;
        transition-duration: 0.2s;
 
    }
 
    .text-gold {
-       color: #c19e65;
+       color: #d4af37;
    }
 
    #btn-button {
-       color: #c19e65;
-       border: 1px solid #c19e65;
+       color: #d4af37;
+       border: 1px solid #d4af37;
        background-color: transparent;
    }
 
    #btn-button:hover {
        color: black;
-       background-color: #c19e65;
+       background-color: #d4af37;
        transition-duration: 0.2s ease;
    }
 
    .button-exclusive {
-       color: #deb675;
-       border: 1px solid #deb675;
+       color: #d4af37;
+       border: 1px solid #d4af37;
        background-color: transparent;
        font-weight: 400;
    }
 
    .button-exclusive:hover {
        color: black;
-       background-color: #c19e65;
+       background-color: #d4af37;
        font-weight: 400;
        transition-duration: 0.2s;
    }
@@ -172,7 +176,14 @@
        transition: transform 0.3s ease, border-color 0.3s ease;
    }
 
+<<<<<<< HEAD
    .trust-box:hover {
        transform: translateY(-4px);
        border-color: #c19e65;
    }
+=======
+.trust-box:hover {
+  transform: translateY(-4px);
+  border-color: #d4af37;
+}
+>>>>>>> e58ae79157aade3fb1ae24b0d38f58894529170c
